@@ -1,4 +1,4 @@
-# 🚀 WordPress Migration using Search-Replace-DB
+# 🚀 WordPress Migration using Search-Replace-DB / There may be inaccuracies
 
 When migrating from **Site A** to **Site B**, this tool is essential because it handles "serialized data" that standard SQL exports might break.
 
